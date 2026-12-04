@@ -1,0 +1,6 @@
+# simulation junk
+*.vcd
+*.vvp
+*.log
+work/
+csrc/
