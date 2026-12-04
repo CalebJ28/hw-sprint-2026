@@ -4,9 +4,9 @@
 
 **Name:** Caleb
 
-**Lane:** [ASIC Design / Verification / Digital Circuit Design / Computer Architecture]
+**Lane:** Design Verification
 
-**Goal for Dec 31:** _fill in_
+**Goal for Dec 31:** to get more confidence within my abilities as a Design Verification engineer at AMD
 
 ## Modules
 
